@@ -1,0 +1,216 @@
+- generic [ref=e3]:
+  - generic [ref=e5]:
+    - searchbox "Search anything…" [ref=e8]
+    - generic [ref=e10]:
+      - button "Notifications" [ref=e12] [cursor=pointer]
+      - 'button "Cloud mood: Bento Sky" [ref=e16] [cursor=pointer]'
+      - button "Menu" [ref=e19] [cursor=pointer]
+  - generic [ref=e22]:
+    - generic [ref=e23]:
+      - img "Logo" [ref=e25]
+      - button [ref=e26] [cursor=pointer]
+    - generic [ref=e30]:
+      - button [ref=e32] [cursor=pointer]:
+        - img "Profile" [ref=e33]
+      - generic [ref=e37]:
+        - paragraph [ref=e38]: Preview User
+        - paragraph [ref=e39]: Hr
+      - button "Switch to dark" [ref=e40] [cursor=pointer]
+    - generic [ref=e43]:
+      - generic [ref=e44]:
+        - generic [ref=e45]: Overview
+        - list [ref=e46]:
+          - listitem [ref=e47] [cursor=pointer]:
+            - generic [ref=e51]: Home
+          - listitem [ref=e52] [cursor=pointer]:
+            - generic [ref=e56]: Hr Dashboard
+          - listitem [ref=e57] [cursor=pointer]:
+            - generic [ref=e61]: Inbox
+          - listitem [ref=e64] [cursor=pointer]:
+            - generic [ref=e68]: Chat
+      - generic [ref=e69]:
+        - generic [ref=e70]: Core HR
+        - list [ref=e71]:
+          - listitem [ref=e72] [cursor=pointer]:
+            - generic [ref=e76]: Onboarding
+          - listitem [ref=e77] [cursor=pointer]:
+            - generic [ref=e81]: All Employees
+          - listitem [ref=e82] [cursor=pointer]:
+            - generic [ref=e86]: Performance
+          - listitem [ref=e87] [cursor=pointer]:
+            - generic [ref=e91]: Complaint Management
+          - listitem [ref=e92] [cursor=pointer]:
+            - generic [ref=e96]: Compensation
+          - listitem [ref=e97] [cursor=pointer]:
+            - generic [ref=e101]: IT Declarations
+          - listitem [ref=e102] [cursor=pointer]:
+            - generic [ref=e106]: Leaves
+          - listitem [ref=e107] [cursor=pointer]:
+            - generic [ref=e111]: Emp Attendance
+          - listitem [ref=e112] [cursor=pointer]:
+            - generic [ref=e116]: Employee Locations
+          - listitem [ref=e117] [cursor=pointer]:
+            - generic [ref=e121]: Organization
+          - listitem [ref=e122] [cursor=pointer]:
+            - generic [ref=e126]: Emp password Request
+      - generic [ref=e127]:
+        - generic [ref=e128]: Hiring
+        - list [ref=e129]:
+          - listitem [ref=e130] [cursor=pointer]:
+            - generic [ref=e134]: Job Openings
+          - listitem [ref=e135] [cursor=pointer]:
+            - generic [ref=e139]: Applications
+          - listitem [ref=e140] [cursor=pointer]:
+            - generic [ref=e144]: Automation
+      - generic [ref=e145]:
+        - generic [ref=e146]: Payroll
+        - list [ref=e147]:
+          - listitem [ref=e148] [cursor=pointer]:
+            - generic [ref=e153]: Payroll DashBoard
+          - listitem [ref=e154] [cursor=pointer]:
+            - generic [ref=e158]: Run Payroll
+          - listitem [ref=e159] [cursor=pointer]:
+            - generic [ref=e163]: Payroll Summary
+          - listitem [ref=e164] [cursor=pointer]:
+            - generic [ref=e170]: Payroll Settings
+          - listitem [ref=e171] [cursor=pointer]:
+            - generic [ref=e175]: Payslips
+          - listitem [ref=e176] [cursor=pointer]:
+            - generic [ref=e180]: Employee Bank Accounts
+          - listitem [ref=e181] [cursor=pointer]:
+            - generic [ref=e185]: Settlements
+          - listitem [ref=e186] [cursor=pointer]:
+            - generic [ref=e190]: Payroll Forms
+      - generic [ref=e191]:
+        - generic [ref=e192]: Reports & Accounts
+        - list [ref=e193]:
+          - listitem [ref=e194] [cursor=pointer]:
+            - generic [ref=e198]: Report Invoice
+          - listitem [ref=e199] [cursor=pointer]:
+            - generic [ref=e203]: Report Expenses
+          - listitem [ref=e204] [cursor=pointer]:
+            - generic [ref=e208]: Account Payment
+          - listitem [ref=e209] [cursor=pointer]:
+            - generic [ref=e213]: Account Expenses
+          - listitem [ref=e214] [cursor=pointer]:
+            - generic [ref=e218]: Account Invoice
+      - generic [ref=e219]:
+        - generic [ref=e220]: Projects
+        - list [ref=e221]:
+          - listitem [ref=e222] [cursor=pointer]:
+            - generic [ref=e226]: Project Dashboard
+          - listitem [ref=e227] [cursor=pointer]:
+            - generic [ref=e231]: Projects
+          - listitem [ref=e232] [cursor=pointer]:
+            - generic [ref=e236]: Project Grid
+          - listitem [ref=e237] [cursor=pointer]:
+            - generic [ref=e241]: Project Detail
+          - listitem [ref=e242] [cursor=pointer]:
+            - generic [ref=e246]: Add Project
+          - listitem [ref=e247] [cursor=pointer]:
+            - generic [ref=e251]: Clients
+          - listitem [ref=e252] [cursor=pointer]:
+            - generic [ref=e256]: Teams
+          - listitem [ref=e257] [cursor=pointer]:
+            - generic [ref=e261]: Project Tickets
+      - generic [ref=e262]:
+        - generic [ref=e263]: Social
+        - list [ref=e264]:
+          - listitem [ref=e265] [cursor=pointer]:
+            - generic [ref=e269]: Posts
+          - listitem [ref=e270] [cursor=pointer]:
+            - generic [ref=e275]: HR Social
+          - listitem [ref=e276] [cursor=pointer]:
+            - generic [ref=e280]: Activities
+          - listitem [ref=e281] [cursor=pointer]:
+            - generic [ref=e285]: Events
+          - listitem [ref=e286] [cursor=pointer]:
+            - generic [ref=e290]: Holiday
+      - listitem [ref=e292] [cursor=pointer]:
+        - generic [ref=e295]: Logout
+    - generic [ref=e297]:
+      - generic [ref=e298]: HRMS
+      - generic [ref=e299]: v1.0.0
+  - generic [ref=e302]:
+    - generic [ref=e304]:
+      - paragraph [ref=e305]: Friday, December 4, 2026
+      - heading "Good morning, Preview User 👋" [level=1] [ref=e306]
+      - paragraph [ref=e307]: Here's a quick overview of your workspace, payroll, and everything happening around you.
+      - generic [ref=e308]:
+        - generic [ref=e309]: Employee View
+        - generic [ref=e312]: All systems operational
+    - generic [ref=e335]:
+      - heading "Quick Actions" [level=2] [ref=e336]
+      - generic [ref=e339]:
+        - button "Payslips" [ref=e340] [cursor=pointer]
+        - button "Inbox" [ref=e345] [cursor=pointer]
+        - button "Chat" [ref=e350] [cursor=pointer]
+    - generic [ref=e355]:
+      - heading "All Services" [level=2] [ref=e356]
+      - generic [ref=e360]:
+        - generic [ref=e361]:
+          - generic [ref=e362]:
+            - generic [ref=e366]:
+              - heading "Core HR" [level=3] [ref=e367]
+              - paragraph [ref=e368]: Employees, leaves & compensation
+            - generic [ref=e369]: "11"
+          - generic [ref=e371]:
+            - button "Onboarding" [ref=e372] [cursor=pointer]
+            - button "All Employees" [ref=e377] [cursor=pointer]
+            - button "Performance" [ref=e382] [cursor=pointer]
+            - button "Complaint Management" [ref=e387] [cursor=pointer]
+            - button "Compensation" [ref=e392] [cursor=pointer]
+            - button "IT Declarations" [ref=e397] [cursor=pointer]
+          - button "Explore" [ref=e402] [cursor=pointer]
+        - generic [ref=e405]:
+          - generic [ref=e406]:
+            - generic [ref=e410]:
+              - heading "Hiring" [level=3] [ref=e411]
+              - paragraph [ref=e412]: Job openings & applications
+            - generic [ref=e413]: "3"
+          - generic [ref=e415]:
+            - button "Job Openings" [ref=e416] [cursor=pointer]
+            - button "Applications" [ref=e421] [cursor=pointer]
+            - button "Automation" [ref=e426] [cursor=pointer]
+          - button "Explore" [ref=e431] [cursor=pointer]
+        - generic [ref=e434]:
+          - generic [ref=e435]:
+            - generic [ref=e439]:
+              - heading "Payroll" [level=3] [ref=e440]
+              - paragraph [ref=e441]: Run payroll & settlements
+            - generic [ref=e442]: "8"
+          - generic [ref=e444]:
+            - button "Payroll DashBoard" [ref=e445] [cursor=pointer]
+            - button "Run Payroll" [ref=e451] [cursor=pointer]
+            - button "Payroll Summary" [ref=e456] [cursor=pointer]
+            - button "Payroll Settings" [ref=e461] [cursor=pointer]
+            - button "Payslips" [ref=e468] [cursor=pointer]
+            - button "Employee Bank Accounts" [ref=e473] [cursor=pointer]
+          - button "Explore" [ref=e478] [cursor=pointer]
+        - generic [ref=e481]:
+          - generic [ref=e482]:
+            - generic [ref=e486]:
+              - heading "Projects" [level=3] [ref=e487]
+              - paragraph [ref=e488]: Projects, teams & tickets
+            - generic [ref=e489]: "8"
+          - generic [ref=e491]:
+            - button "Project Dashboard" [ref=e492] [cursor=pointer]
+            - button "Projects" [ref=e497] [cursor=pointer]
+            - button "Project Grid" [ref=e502] [cursor=pointer]
+            - button "Project Detail" [ref=e507] [cursor=pointer]
+            - button "Add Project" [ref=e512] [cursor=pointer]
+            - button "Clients" [ref=e517] [cursor=pointer]
+          - button "Explore" [ref=e522] [cursor=pointer]
+        - generic [ref=e525]:
+          - generic [ref=e526]:
+            - generic [ref=e531]:
+              - heading "Social" [level=3] [ref=e532]
+              - paragraph [ref=e533]: Posts, events & activities
+            - generic [ref=e534]: "5"
+          - generic [ref=e536]:
+            - button "Posts" [ref=e537] [cursor=pointer]
+            - button "HR Social" [ref=e542] [cursor=pointer]
+            - button "Activities" [ref=e548] [cursor=pointer]
+            - button "Events" [ref=e553] [cursor=pointer]
+            - button "Holiday" [ref=e558] [cursor=pointer]
+          - button "Explore" [ref=e563] [cursor=pointer]

@@ -1,0 +1,92 @@
+[   27463ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5175/node_modules/.vite/deps/chunk-RPCDYKBN.js?v=cab835e9:21551
+[   28886ms] [WARNING] ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition. @ http://127.0.0.1:5175/node_modules/.vite/deps/react-router-dom.js?v=cab835e9:4436
+[   28886ms] [WARNING] ⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath. @ http://127.0.0.1:5175/node_modules/.vite/deps/react-router-dom.js?v=cab835e9:4436
+[   50231ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:5175/node_modules/.vite/deps/chunk-RPCDYKBN.js?v=cab835e9:21551
+[   51607ms] [WARNING] ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition. @ http://127.0.0.1:5175/node_modules/.vite/deps/react-router-dom.js?v=cab835e9:4436
+[   51608ms] [WARNING] ⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath. @ http://127.0.0.1:5175/node_modules/.vite/deps/react-router-dom.js?v=cab835e9:4436
+[   52264ms] [ERROR] Access to XMLHttpRequest at 'http://localhost:8000/api/v1/leaves/balance/my' from origin 'http://127.0.0.1:5175' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ http://127.0.0.1:5175/hr:1
+[   52266ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://localhost:8000/api/v1/leaves/balance/my:1
+[   52427ms] [ERROR] Access to XMLHttpRequest at 'http://localhost:8000/api/v1/tickets/stats' from origin 'http://127.0.0.1:5175' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ http://127.0.0.1:5175/hr:1
+[   52428ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://localhost:8000/api/v1/tickets/stats:1
+[   52574ms] [ERROR] Access to XMLHttpRequest at 'http://localhost:8000/api/v1/notifications/unread-count' from origin 'http://127.0.0.1:5175' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ http://127.0.0.1:5175/hr:1
+[   52574ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://localhost:8000/api/v1/notifications/unread-count:1
+[   52709ms] [ERROR] Access to XMLHttpRequest at 'http://localhost:8000/api/v1/payroll/payslips' from origin 'http://127.0.0.1:5175' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ http://127.0.0.1:5175/hr:1
+[   52710ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://localhost:8000/api/v1/payroll/payslips:1
+[   52764ms] [ERROR] Access to XMLHttpRequest at 'http://localhost:8000/api/v1/attendance' from origin 'http://127.0.0.1:5175' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ http://127.0.0.1:5175/hr:1
+[   52765ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://localhost:8000/api/v1/attendance:1
+[   52788ms] [ERROR] Access to XMLHttpRequest at 'http://localhost:8000/api/v1/notifications/unread-count' from origin 'http://127.0.0.1:5175' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ http://127.0.0.1:5175/hr:1
+[   52788ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://localhost:8000/api/v1/notifications/unread-count:1
+[   52807ms] [ERROR] Access to XMLHttpRequest at 'http://localhost:8000/api/v1/auth/profile' from origin 'http://127.0.0.1:5175' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ http://127.0.0.1:5175/hr:1
+[   52807ms] [ERROR] Profile image loading failed: AxiosError: Network Error
+    at XMLHttpRequest.handleError (http://127.0.0.1:5175/node_modules/.vite/deps/axios.js?v=cab835e9:1669:19)
+    at Axios.request (http://127.0.0.1:5175/node_modules/.vite/deps/axios.js?v=cab835e9:2255:41)
+    at async http://127.0.0.1:5175/src/components/Sidebar.jsx:621:26 @ http://127.0.0.1:5175/src/components/Sidebar.jsx:626
+[   52808ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://localhost:8000/api/v1/auth/profile:1
+[   52829ms] [ERROR] Access to XMLHttpRequest at 'http://localhost:8000/api/v1/auth/profile' from origin 'http://127.0.0.1:5175' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ http://127.0.0.1:5175/hr:1
+[   52852ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://localhost:8000/api/v1/auth/profile:1
+[   52893ms] [ERROR] Access to XMLHttpRequest at 'http://localhost:8000/api/v1/notifications/unread-count' from origin 'http://127.0.0.1:5175' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ http://127.0.0.1:5175/hr:1
+[   52896ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://localhost:8000/api/v1/notifications/unread-count:1
+[   52916ms] [ERROR] Access to XMLHttpRequest at 'http://localhost:8000/api/v1/preferences/theme' from origin 'http://127.0.0.1:5175' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ http://127.0.0.1:5175/hr:1
+[   52916ms] [ERROR] Unable to load theme preferences. @ http://127.0.0.1:5175/src/context/ThemeContext.jsx:212
+[   52917ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://localhost:8000/api/v1/preferences/theme:1
+[   52962ms] [ERROR] Access to XMLHttpRequest at 'http://localhost:8000/api/v1/preferences/theme' from origin 'http://127.0.0.1:5175' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ http://127.0.0.1:5175/hr:1
+[   52962ms] [ERROR] Unable to load theme preferences. @ http://127.0.0.1:5175/src/context/ThemeContext.jsx:212
+[   52963ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://localhost:8000/api/v1/preferences/theme:1
+[   52981ms] [ERROR] Access to XMLHttpRequest at 'http://localhost:8000/api/v1/attendance' from origin 'http://127.0.0.1:5175' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ http://127.0.0.1:5175/hr:1
+[   52982ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://localhost:8000/api/v1/attendance:1
+[   52998ms] [ERROR] Access to XMLHttpRequest at 'http://localhost:8000/api/v1/leaves/balance/my' from origin 'http://127.0.0.1:5175' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ http://127.0.0.1:5175/hr:1
+[   52998ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://localhost:8000/api/v1/leaves/balance/my:1
+[   53015ms] [ERROR] Access to XMLHttpRequest at 'http://localhost:8000/api/v1/payroll/payslips' from origin 'http://127.0.0.1:5175' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ http://127.0.0.1:5175/hr:1
+[   53015ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://localhost:8000/api/v1/payroll/payslips:1
+[   53110ms] [ERROR] Access to XMLHttpRequest at 'http://localhost:8000/api/v1/tickets/stats' from origin 'http://127.0.0.1:5175' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ http://127.0.0.1:5175/hr:1
+[   53111ms] [WARNING] [HomeDashboard] leave balance failed: AxiosError: Network Error
+    at XMLHttpRequest.handleError (http://127.0.0.1:5175/node_modules/.vite/deps/axios.js?v=cab835e9:1669:19)
+    at Axios.request (http://127.0.0.1:5175/node_modules/.vite/deps/axios.js?v=cab835e9:2255:41)
+    at async Promise.allSettled (index 0)
+    at async http://127.0.0.1:5175/src/components/HomeDashboard.jsx:391:23 @ http://127.0.0.1:5175/src/components/HomeDashboard.jsx:414
+[   53111ms] [WARNING] [HomeDashboard] attendance failed: AxiosError: Network Error
+    at XMLHttpRequest.handleError (http://127.0.0.1:5175/node_modules/.vite/deps/axios.js?v=cab835e9:1669:19)
+    at Axios.request (http://127.0.0.1:5175/node_modules/.vite/deps/axios.js?v=cab835e9:2255:41)
+    at async Promise.allSettled (index 1)
+    at async http://127.0.0.1:5175/src/components/HomeDashboard.jsx:391:23 @ http://127.0.0.1:5175/src/components/HomeDashboard.jsx:470
+[   53111ms] [WARNING] [HomeDashboard] payslip failed: AxiosError: Network Error
+    at XMLHttpRequest.handleError (http://127.0.0.1:5175/node_modules/.vite/deps/axios.js?v=cab835e9:1669:19)
+    at Axios.request (http://127.0.0.1:5175/node_modules/.vite/deps/axios.js?v=cab835e9:2255:41)
+    at async Promise.allSettled (index 2)
+    at async http://127.0.0.1:5175/src/components/HomeDashboard.jsx:391:23 @ http://127.0.0.1:5175/src/components/HomeDashboard.jsx:500
+[   53111ms] [WARNING] [HomeDashboard] tickets failed: AxiosError: Network Error
+    at XMLHttpRequest.handleError (http://127.0.0.1:5175/node_modules/.vite/deps/axios.js?v=cab835e9:1669:19)
+    at Axios.request (http://127.0.0.1:5175/node_modules/.vite/deps/axios.js?v=cab835e9:2255:41)
+    at async Promise.allSettled (index 3)
+    at async http://127.0.0.1:5175/src/components/HomeDashboard.jsx:391:23 @ http://127.0.0.1:5175/src/components/HomeDashboard.jsx:519
+[   53111ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://localhost:8000/api/v1/tickets/stats:1
+[   53173ms] [ERROR] Access to XMLHttpRequest at 'http://localhost:8000/api/v1/notifications/unread-count' from origin 'http://127.0.0.1:5175' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ http://127.0.0.1:5175/hr:1
+[   53174ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://localhost:8000/api/v1/notifications/unread-count:1
+[   53214ms] [ERROR] Access to XMLHttpRequest at 'http://localhost:8000/api/v1/preferences/theme' from origin 'http://127.0.0.1:5175' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ http://127.0.0.1:5175/hr:1
+[   53214ms] [ERROR] Unable to load theme preferences. @ http://127.0.0.1:5175/src/context/ThemeContext.jsx:212
+[   53214ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://localhost:8000/api/v1/preferences/theme:1
+[   53219ms] [ERROR] Access to XMLHttpRequest at 'http://localhost:8000/api/v1/auth/profile' from origin 'http://127.0.0.1:5175' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ http://127.0.0.1:5175/hr:1
+[   53219ms] [ERROR] Profile image loading failed: AxiosError: Network Error
+    at XMLHttpRequest.handleError (http://127.0.0.1:5175/node_modules/.vite/deps/axios.js?v=cab835e9:1669:19)
+    at Axios.request (http://127.0.0.1:5175/node_modules/.vite/deps/axios.js?v=cab835e9:2255:41)
+    at async http://127.0.0.1:5175/src/components/Sidebar.jsx:621:26 @ http://127.0.0.1:5175/src/components/Sidebar.jsx:626
+[   53219ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://localhost:8000/api/v1/auth/profile:1
+[   53231ms] [ERROR] Access to XMLHttpRequest at 'http://localhost:8000/api/v1/auth/profile' from origin 'http://127.0.0.1:5175' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ http://127.0.0.1:5175/hr:1
+[   53232ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://localhost:8000/api/v1/auth/profile:1
+[   53243ms] [ERROR] Access to XMLHttpRequest at 'http://localhost:8000/api/v1/preferences/theme' from origin 'http://127.0.0.1:5175' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ http://127.0.0.1:5175/hr:1
+[   53244ms] [ERROR] Unable to load theme preferences. @ http://127.0.0.1:5175/src/context/ThemeContext.jsx:212
+[   53244ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://localhost:8000/api/v1/preferences/theme:1
+[   53576ms] [ERROR] Access to XMLHttpRequest at 'http://localhost:8000/api/v1/preferences/theme/hr' from origin 'http://127.0.0.1:5175' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ http://127.0.0.1:5175/hr:1
+[   53576ms] [ERROR] Unable to save theme preferences. @ http://127.0.0.1:5175/src/context/ThemeContext.jsx:240
+[   53576ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://localhost:8000/api/v1/preferences/theme/hr:1
+[   53608ms] [ERROR] Access to XMLHttpRequest at 'http://localhost:8000/api/v1/preferences/theme/hr' from origin 'http://127.0.0.1:5175' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ http://127.0.0.1:5175/hr:1
+[   53609ms] [ERROR] Unable to save theme preferences. @ http://127.0.0.1:5175/src/context/ThemeContext.jsx:240
+[   53609ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://localhost:8000/api/v1/preferences/theme/hr:1
+[   81648ms] [ERROR] Access to XMLHttpRequest at 'http://localhost:8000/api/v1/notifications/unread-count' from origin 'http://127.0.0.1:5175' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ http://127.0.0.1:5175/hr:1
+[   81649ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://localhost:8000/api/v1/notifications/unread-count:1
+[   81653ms] [ERROR] Access to XMLHttpRequest at 'http://localhost:8000/api/v1/notifications/unread-count' from origin 'http://127.0.0.1:5175' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ http://127.0.0.1:5175/hr:1
+[   81654ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://localhost:8000/api/v1/notifications/unread-count:1
+[  111650ms] [ERROR] Access to XMLHttpRequest at 'http://localhost:8000/api/v1/notifications/unread-count' from origin 'http://127.0.0.1:5175' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ http://127.0.0.1:5175/hr:1
+[  111651ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://localhost:8000/api/v1/notifications/unread-count:1
+[  111653ms] [ERROR] Access to XMLHttpRequest at 'http://localhost:8000/api/v1/notifications/unread-count' from origin 'http://127.0.0.1:5175' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ http://127.0.0.1:5175/hr:1
+[  111653ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://localhost:8000/api/v1/notifications/unread-count:1
