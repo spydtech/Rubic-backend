@@ -527,6 +527,7 @@ class Settings(BaseSettings):
         "https://www.rubichr.com",
         "https://rubichr.com",
         "https://api.rubichr.com",
+        "https://localhost",
     ]
 
 

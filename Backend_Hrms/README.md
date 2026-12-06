@@ -7,6 +7,21 @@ uvicorn app.main:app --reload
 Set `SECRET_KEY`, `MYSQL_PASSWORD`, and `SUPER_ADMIN_PASSWORD` in the
 environment or an untracked `.env` file before starting the backend.
 
+## Production deployment
+
+Set `MYSQL_HOST`, `MYSQL_PORT`, `MYSQL_USER`, `MYSQL_PASSWORD`, and `MYSQL_DB`
+in the backend hosting environment using the database provider's values.
+Store the password and other secrets in the hosting provider's secret settings;
+do not commit them to Git. Restart the backend after changing the settings.
+Use a unique `SECRET_KEY` and `SUPER_ADMIN_PASSWORD` for production.
+
+The default CORS settings allow `https://www.rubichr.com` and the Capacitor
+Android origin `https://localhost`. If `CORS_ORIGINS` is set in the hosting
+environment, it replaces the defaults: include both origins and any others
+needed by your deployment in that JSON array. Check that the reverse proxy
+also permits OPTIONS requests. The mobile app uses
+`https://api.hrms.spydtech.com/api/v1`.
+
 ## HRMS features
 
 - Theme preferences are stored per authenticated user and theme scope.
